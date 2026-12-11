@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ac-grad" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D4AFF"/>
+      <stop offset="50%" stop-color="#E6569B"/>
+      <stop offset="100%" stop-color="#FF9770"/>
+    </linearGradient>
+    <linearGradient id="ac-leg" x1="12" y1="54" x2="36" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFAE78"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#131836"/>
+  <path d="M32 10L51 52H40.5L32 32.5L23.5 52H13L32 10Z" fill="url(#ac-grad)"/>
+  <path d="M32 10L23.5 52H13L32 10Z" fill="url(#ac-leg)" opacity="0.88"/>
+  <path d="M32 37L35.2 44.5L32 52L28.8 44.5L32 37Z" fill="#6EE7B7"/>
+  <path d="M49 13L50.6 16.4L54 18L50.6 19.6L49 23L47.4 19.6L44 18L47.4 16.4L49 13Z" fill="#FF9770"/>
+</svg>
